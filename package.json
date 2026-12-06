@@ -15,7 +15,9 @@
   },
   "homepage": "https://github.com/Viveksrinivasamoorthy/pw-demo#readme",
   "devDependencies": {
+    "@playwright/mcp": "^0.0.86",
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   }
 }
