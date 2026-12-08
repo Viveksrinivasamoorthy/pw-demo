@@ -1,380 +1,276 @@
-<testsuites id="" name="" tests="81" failures="0" skipped="81" errors="0" time="0.07231200000000002">
-<testsuite name="01-first.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="login page loads" classname="01-first.spec.js">
-<skipped>
-</skipped>
+<testsuites id="" name="" tests="78" failures="0" skipped="2" errors="0" time="32.172239999999995">
+<testsuite name="01-first.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.642" errors="0">
+<testcase name="login page loads" classname="01-first.spec.js" time="0.642">
 </testcase>
 </testsuite>
-<testsuite name="03-survival.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="6" failures="0" skipped="6" time="0" errors="0">
-<testcase name="v1 original page › long XPath" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v1 original page › CSS class" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v1 original page › getByRole" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › long XPath" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › CSS class" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › getByRole" classname="03-survival.spec.js">
-<skipped>
-</skipped>
+<testsuite name="04-autowait.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.689" errors="0">
+<testcase name="auto-wait: the button appears after 2 seconds" classname="04-autowait.spec.js" time="2.689">
 </testcase>
 </testsuite>
-<testsuite name="04-autowait.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="auto-wait: the button appears after 2 seconds" classname="04-autowait.spec.js">
-<skipped>
-</skipped>
+<testsuite name="05-parallel.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="10" failures="0" skipped="0" time="4.811" errors="0">
+<testcase name="login page loads #1" classname="05-parallel.spec.js" time="0.652">
+</testcase>
+<testcase name="login page loads #2" classname="05-parallel.spec.js" time="0.668">
+</testcase>
+<testcase name="login page loads #3" classname="05-parallel.spec.js" time="0.553">
+</testcase>
+<testcase name="login page loads #4" classname="05-parallel.spec.js" time="0.462">
+</testcase>
+<testcase name="login page loads #5" classname="05-parallel.spec.js" time="0.489">
+</testcase>
+<testcase name="login page loads #6" classname="05-parallel.spec.js" time="0.391">
+</testcase>
+<testcase name="login page loads #7" classname="05-parallel.spec.js" time="0.397">
+</testcase>
+<testcase name="login page loads #8" classname="05-parallel.spec.js" time="0.379">
+</testcase>
+<testcase name="login page loads #9" classname="05-parallel.spec.js" time="0.401">
+</testcase>
+<testcase name="login page loads #10" classname="05-parallel.spec.js" time="0.419">
 </testcase>
 </testsuite>
-<testsuite name="05-parallel.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="10" failures="0" skipped="10" time="0" errors="0">
-<testcase name="login page loads #1" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
+<testsuite name="06-api.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.921" errors="0">
+<testcase name="GET a user" classname="06-api.spec.js" time="0.091">
 </testcase>
-<testcase name="login page loads #2" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #3" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #4" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #5" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #6" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #7" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #8" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #9" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #10" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
+<testcase name="POST creates a post" classname="06-api.spec.js" time="0.83">
 </testcase>
 </testsuite>
-<testsuite name="06-api.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
-<testcase name="GET a user" classname="06-api.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="POST creates a post" classname="06-api.spec.js">
-<skipped>
-</skipped>
+<testsuite name="06-mock.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.13" errors="0">
+<testcase name="UI shows a friendly message when the API fails (mocked)" classname="06-mock.spec.js" time="0.13">
 </testcase>
 </testsuite>
-<testsuite name="06-mock.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="UI shows a friendly message when the API fails (mocked)" classname="06-mock.spec.js">
-<skipped>
-</skipped>
+<testsuite name="07-performance.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="3" failures="0" skipped="0" time="6.297" errors="0">
+<testcase name="login page loads within budget" classname="07-performance.spec.js" time="0.332">
+<system-out>
+<![CDATA[Page timings (ms): { timeToFirstByte: [33m23[39m, domContentLoaded: [33m225[39m }
+]]>
+</system-out>
+</testcase>
+<testcase name="page still works on a slow network (Chromium only)" classname="07-performance.spec.js" time="4.856">
+<system-out>
+<![CDATA[Loaded on a slow network in [33m4757[39m ms
+]]>
+</system-out>
+</testcase>
+<testcase name="API answers fast enough" classname="07-performance.spec.js" time="1.109">
+<system-out>
+<![CDATA[API response time (ms): [33m1104[39m
+]]>
+</system-out>
 </testcase>
 </testsuite>
-<testsuite name="07-performance.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="3" failures="0" skipped="3" time="0" errors="0">
-<testcase name="login page loads within budget" classname="07-performance.spec.js">
-<skipped>
-</skipped>
+<testsuite name="add-one-item-to-the-cart.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.54" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC03: Add one item to the cart" classname="add-one-item-to-the-cart.spec.js" time="0.54">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="2" failures="0" skipped="0" time="1.23" errors="0">
+<testcase name="has title" classname="example.spec.js" time="0.525">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="0.705">
+</testcase>
+</testsuite>
+<testsuite name="locked-out-user-cannot-log-in.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.595" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC02: Locked out user cannot log in" classname="locked-out-user-cannot-log-in.spec.js" time="0.595">
+</testcase>
+</testsuite>
+<testsuite name="logout-returns-to-the-login-page.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.609" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC05: Logout returns to the login page" classname="logout-returns-to-the-login-page.spec.js" time="1.609">
+</testcase>
+</testsuite>
+<testsuite name="seed.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.39" errors="0">
+<testcase name="seed" classname="seed.spec.js" time="0.39">
+</testcase>
+</testsuite>
+<testsuite name="sort-products-by-price-low-to-high.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.556" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC04: Sort products by price, low to high" classname="sort-products-by-price-low-to-high.spec.js" time="0.556">
+</testcase>
+</testsuite>
+<testsuite name="valid-user-can-log-in.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.507" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC01: Valid user can log in" classname="valid-user-can-log-in.spec.js" time="0.507">
+</testcase>
+</testsuite>
+<testsuite name="01-first.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.384" errors="0">
+<testcase name="login page loads" classname="01-first.spec.js" time="2.384">
+</testcase>
+</testsuite>
+<testsuite name="04-autowait.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="4.445" errors="0">
+<testcase name="auto-wait: the button appears after 2 seconds" classname="04-autowait.spec.js" time="4.445">
+</testcase>
+</testsuite>
+<testsuite name="05-parallel.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="10" failures="0" skipped="0" time="17.078" errors="0">
+<testcase name="login page loads #1" classname="05-parallel.spec.js" time="3.392">
+</testcase>
+<testcase name="login page loads #2" classname="05-parallel.spec.js" time="3.62">
+</testcase>
+<testcase name="login page loads #3" classname="05-parallel.spec.js" time="1.29">
+</testcase>
+<testcase name="login page loads #4" classname="05-parallel.spec.js" time="1.278">
+</testcase>
+<testcase name="login page loads #5" classname="05-parallel.spec.js" time="1.131">
+</testcase>
+<testcase name="login page loads #6" classname="05-parallel.spec.js" time="1.298">
+</testcase>
+<testcase name="login page loads #7" classname="05-parallel.spec.js" time="1.224">
+</testcase>
+<testcase name="login page loads #8" classname="05-parallel.spec.js" time="1.235">
+</testcase>
+<testcase name="login page loads #9" classname="05-parallel.spec.js" time="1.287">
+</testcase>
+<testcase name="login page loads #10" classname="05-parallel.spec.js" time="1.323">
+</testcase>
+</testsuite>
+<testsuite name="06-api.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="2" failures="0" skipped="0" time="1.086" errors="0">
+<testcase name="GET a user" classname="06-api.spec.js" time="0.154">
+</testcase>
+<testcase name="POST creates a post" classname="06-api.spec.js" time="0.932">
+</testcase>
+</testsuite>
+<testsuite name="06-mock.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.493" errors="0">
+<testcase name="UI shows a friendly message when the API fails (mocked)" classname="06-mock.spec.js" time="0.493">
+</testcase>
+</testsuite>
+<testsuite name="07-performance.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="3" failures="0" skipped="1" time="2.295" errors="0">
+<testcase name="login page loads within budget" classname="07-performance.spec.js" time="0.99">
+<system-out>
+<![CDATA[Page timings (ms): { timeToFirstByte: [33m133[39m, domContentLoaded: [33m415[39m }
+]]>
+</system-out>
 </testcase>
 <testcase name="page still works on a slow network (Chromium only)" classname="07-performance.spec.js">
+<properties>
+<property name="skip" value="CDP throttling works in Chromium only">
+</property>
+</properties>
 <skipped>
 </skipped>
 </testcase>
-<testcase name="API answers fast enough" classname="07-performance.spec.js">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
-<testcase name="has title" classname="example.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="get started link" classname="example.spec.js">
-<skipped>
-</skipped>
+<testcase name="API answers fast enough" classname="07-performance.spec.js" time="0.896">
+<system-out>
+<![CDATA[API response time (ms): [33m888[39m
+]]>
+</system-out>
 </testcase>
 </testsuite>
-<testsuite name="seed.spec.ts" timestamp="2026-12-06T08:19:01.526Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="Test group › seed" classname="seed.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="add-one-item-to-the-cart.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.641" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC03: Add one item to the cart" classname="add-one-item-to-the-cart.spec.js" time="1.641">
 </testcase>
 </testsuite>
-<testsuite name="01-first.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="login page loads" classname="01-first.spec.js">
-<skipped>
-</skipped>
+<testsuite name="example.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="2" failures="0" skipped="0" time="4.678" errors="0">
+<testcase name="has title" classname="example.spec.js" time="1.561">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="3.117">
 </testcase>
 </testsuite>
-<testsuite name="03-survival.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="6" failures="0" skipped="6" time="0" errors="0">
-<testcase name="v1 original page › long XPath" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v1 original page › CSS class" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v1 original page › getByRole" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › long XPath" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › CSS class" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › getByRole" classname="03-survival.spec.js">
-<skipped>
-</skipped>
+<testsuite name="locked-out-user-cannot-log-in.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.859" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC02: Locked out user cannot log in" classname="locked-out-user-cannot-log-in.spec.js" time="1.859">
 </testcase>
 </testsuite>
-<testsuite name="04-autowait.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="auto-wait: the button appears after 2 seconds" classname="04-autowait.spec.js">
-<skipped>
-</skipped>
+<testsuite name="logout-returns-to-the-login-page.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="3.174" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC05: Logout returns to the login page" classname="logout-returns-to-the-login-page.spec.js" time="3.174">
 </testcase>
 </testsuite>
-<testsuite name="05-parallel.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="10" failures="0" skipped="10" time="0" errors="0">
-<testcase name="login page loads #1" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #2" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #3" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #4" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #5" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #6" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #7" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #8" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #9" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #10" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
+<testsuite name="seed.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.802" errors="0">
+<testcase name="seed" classname="seed.spec.js" time="1.802">
 </testcase>
 </testsuite>
-<testsuite name="06-api.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="2" failures="0" skipped="2" time="0" errors="0">
-<testcase name="GET a user" classname="06-api.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="POST creates a post" classname="06-api.spec.js">
-<skipped>
-</skipped>
+<testsuite name="sort-products-by-price-low-to-high.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.112" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC04: Sort products by price, low to high" classname="sort-products-by-price-low-to-high.spec.js" time="2.112">
 </testcase>
 </testsuite>
-<testsuite name="06-mock.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="UI shows a friendly message when the API fails (mocked)" classname="06-mock.spec.js">
-<skipped>
-</skipped>
+<testsuite name="valid-user-can-log-in.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.774" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC01: Valid user can log in" classname="valid-user-can-log-in.spec.js" time="1.774">
 </testcase>
 </testsuite>
-<testsuite name="07-performance.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="3" failures="0" skipped="3" time="0" errors="0">
-<testcase name="login page loads within budget" classname="07-performance.spec.js">
-<skipped>
-</skipped>
+<testsuite name="01-first.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="0.894" errors="0">
+<testcase name="login page loads" classname="01-first.spec.js" time="0.894">
+</testcase>
+</testsuite>
+<testsuite name="04-autowait.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="3.428" errors="0">
+<testcase name="auto-wait: the button appears after 2 seconds" classname="04-autowait.spec.js" time="3.428">
+</testcase>
+</testsuite>
+<testsuite name="05-parallel.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="10" failures="0" skipped="0" time="9.094" errors="0">
+<testcase name="login page loads #1" classname="05-parallel.spec.js" time="1.227">
+</testcase>
+<testcase name="login page loads #2" classname="05-parallel.spec.js" time="1.427">
+</testcase>
+<testcase name="login page loads #3" classname="05-parallel.spec.js" time="1.147">
+</testcase>
+<testcase name="login page loads #4" classname="05-parallel.spec.js" time="0.973">
+</testcase>
+<testcase name="login page loads #5" classname="05-parallel.spec.js" time="0.53">
+</testcase>
+<testcase name="login page loads #6" classname="05-parallel.spec.js" time="0.614">
+</testcase>
+<testcase name="login page loads #7" classname="05-parallel.spec.js" time="0.795">
+</testcase>
+<testcase name="login page loads #8" classname="05-parallel.spec.js" time="0.744">
+</testcase>
+<testcase name="login page loads #9" classname="05-parallel.spec.js" time="0.615">
+</testcase>
+<testcase name="login page loads #10" classname="05-parallel.spec.js" time="1.022">
+</testcase>
+</testsuite>
+<testsuite name="06-api.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="2" failures="0" skipped="0" time="1.213" errors="0">
+<testcase name="GET a user" classname="06-api.spec.js" time="0.193">
+</testcase>
+<testcase name="POST creates a post" classname="06-api.spec.js" time="1.02">
+</testcase>
+</testsuite>
+<testsuite name="06-mock.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="0.589" errors="0">
+<testcase name="UI shows a friendly message when the API fails (mocked)" classname="06-mock.spec.js" time="0.589">
+</testcase>
+</testsuite>
+<testsuite name="07-performance.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="3" failures="0" skipped="1" time="2.727" errors="0">
+<testcase name="login page loads within budget" classname="07-performance.spec.js" time="0.875">
+<system-out>
+<![CDATA[Page timings (ms): { timeToFirstByte: [33m104[39m, domContentLoaded: [33m387[39m }
+]]>
+</system-out>
 </testcase>
 <testcase name="page still works on a slow network (Chromium only)" classname="07-performance.spec.js">
+<properties>
+<property name="skip" value="CDP throttling works in Chromium only">
+</property>
+</properties>
 <skipped>
 </skipped>
 </testcase>
-<testcase name="API answers fast enough" classname="07-performance.spec.js">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="2" failures="0" skipped="2" time="0" errors="0">
-<testcase name="has title" classname="example.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="get started link" classname="example.spec.js">
-<skipped>
-</skipped>
+<testcase name="API answers fast enough" classname="07-performance.spec.js" time="1.22">
+<system-out>
+<![CDATA[API response time (ms): [33m1204[39m
+]]>
+</system-out>
 </testcase>
 </testsuite>
-<testsuite name="seed.spec.ts" timestamp="2026-12-06T08:19:01.526Z" hostname="firefox" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="Test group › seed" classname="seed.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="add-one-item-to-the-cart.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.984" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC03: Add one item to the cart" classname="add-one-item-to-the-cart.spec.js" time="1.984">
 </testcase>
 </testsuite>
-<testsuite name="01-first.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="login page loads" classname="01-first.spec.js">
-<skipped>
-</skipped>
+<testsuite name="example.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="2" failures="0" skipped="0" time="3.555" errors="0">
+<testcase name="has title" classname="example.spec.js" time="1.308">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="2.247">
 </testcase>
 </testsuite>
-<testsuite name="03-survival.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="6" failures="0" skipped="6" time="0" errors="0">
-<testcase name="v1 original page › long XPath" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v1 original page › CSS class" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v1 original page › getByRole" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › long XPath" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › CSS class" classname="03-survival.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="v2 after redesign › getByRole" classname="03-survival.spec.js">
-<skipped>
-</skipped>
+<testsuite name="locked-out-user-cannot-log-in.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.616" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC02: Locked out user cannot log in" classname="locked-out-user-cannot-log-in.spec.js" time="1.616">
 </testcase>
 </testsuite>
-<testsuite name="04-autowait.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="auto-wait: the button appears after 2 seconds" classname="04-autowait.spec.js">
-<skipped>
-</skipped>
+<testsuite name="logout-returns-to-the-login-page.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="3.167" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC05: Logout returns to the login page" classname="logout-returns-to-the-login-page.spec.js" time="3.167">
 </testcase>
 </testsuite>
-<testsuite name="05-parallel.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="10" failures="0" skipped="10" time="0" errors="0">
-<testcase name="login page loads #1" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #2" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #3" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #4" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #5" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #6" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #7" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #8" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #9" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="login page loads #10" classname="05-parallel.spec.js">
-<skipped>
-</skipped>
+<testsuite name="seed.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="0.891" errors="0">
+<testcase name="seed" classname="seed.spec.js" time="0.891">
 </testcase>
 </testsuite>
-<testsuite name="06-api.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="2" failures="0" skipped="2" time="0" errors="0">
-<testcase name="GET a user" classname="06-api.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="POST creates a post" classname="06-api.spec.js">
-<skipped>
-</skipped>
+<testsuite name="sort-products-by-price-low-to-high.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.446" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC04: Sort products by price, low to high" classname="sort-products-by-price-low-to-high.spec.js" time="1.446">
 </testcase>
 </testsuite>
-<testsuite name="06-mock.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="UI shows a friendly message when the API fails (mocked)" classname="06-mock.spec.js">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="07-performance.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="3" failures="0" skipped="3" time="0" errors="0">
-<testcase name="login page loads within budget" classname="07-performance.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="page still works on a slow network (Chromium only)" classname="07-performance.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="API answers fast enough" classname="07-performance.spec.js">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="2" failures="0" skipped="2" time="0" errors="0">
-<testcase name="has title" classname="example.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="get started link" classname="example.spec.js">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="seed.spec.ts" timestamp="2026-12-06T08:19:01.526Z" hostname="webkit" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="Test group › seed" classname="seed.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="valid-user-can-log-in.spec.js" timestamp="2026-12-06T11:49:43.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.46" errors="0">
+<testcase name="Scenarios from the Excel sheet › TC01: Valid user can log in" classname="valid-user-can-log-in.spec.js" time="1.46">
 </testcase>
 </testsuite>
 </testsuites>
